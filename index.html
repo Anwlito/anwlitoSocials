@@ -82,17 +82,6 @@ body{
   transform:scale(1.1);
 }
 
-.videoBtn{
-  font-size:70px;
-  cursor:pointer;
-  filter:drop-shadow(0 0 10px cyan);
-  transition:0.2s;
-}
-
-.videoBtn:hover{
-  transform:scale(1.2);
-}
-
 #modOptiButton{
   position:fixed;
   top:15px;
@@ -169,10 +158,6 @@ body::before{
   .botones img{
     height:12vh;
   }
-
-  .videoBtn{
-    font-size:48px;
-  }
 }
 </style>
 </head>
@@ -195,10 +180,8 @@ body::before{
 
 <div class="botones">
 
-  <div class="videoBtn" onclick="openPlaylist()">📺</div>
-
-  <a href="https://anwlitoc.carrd.co/" target="_blank" rel="noopener">
-    <img src="yt2.png" alt="YouTube">
+  <a href="https://anwlito.github.io/anwlitoSocials/AnwChannels.html">
+    <img src="yt2.png" alt="Anwlito Channels">
   </a>
 
   <a href="https://www.tiktok.com/@eliot_friend_anwlito" target="_blank" rel="noopener">
@@ -225,10 +208,6 @@ document.getElementById("startScreen").onclick = () => {
 
   document.getElementById("bgm").play().catch(() => {});
 };
-
-function openPlaylist(){
-  location.href = "https://youtube.com/playlist?list=PLBb0DKDUmZDg&si=EIDTzMlS_kKOpae6";
-}
 
 (() => {
   const canvas = document.getElementById("checkboxCanvas");
@@ -415,5 +394,4 @@ function openPlaylist(){
 </script>
 
 </body>
-  </html>
-  
+</html>
